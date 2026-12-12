@@ -1,1 +1,1 @@
-f=require('fs'),p=f.globSync('/input/*')+'';f.writeFileSync(p.replace(/in/g,'out'),(f.readFileSync(p)+'').replace(/^.*\n|(.)\1*/g,(m,c)=>c?m.length+c:''))
+import f from"fs";let[p]=f.globSync("/i*/*");f.writeFileSync(p.replace(/in/g,"out"),`${f.readFileSync(p)}`.replace(/^.*\n|(.)\1*/g,(m,b)=>m.length+b||""))
